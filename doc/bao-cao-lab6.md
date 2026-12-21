@@ -29,13 +29,16 @@ Ho ten: Nguyễn Vỹ Thiên Long  MSSV: 77482403190
 
 - Flip-flop trong netlist SKY130 cuối: 87 (sky130_fd_sc_hd__dfxtp_1: 87).
 
-Thu chu ky ngan (CLOCK_PERIOD = .... ns):
+Thu chu ky ngan (CLOCK_PERIOD = 3 ns):
 
 | Chi so | Gia tri |
 |---|---|
-| Setup worst slack (ns) | |
-| So vi pham setup | |
-| Goc PVT xau nhat (setup) | |
+| Setup worst slack (ns) | -2.71641 |
+| So vi pham setup | 256 |
+| Goc PVT xau nhat (setup) | max_ss_100C_1v60 (-2.7164 ns) |
+
+
+- Run thử: RUN_2026-12-21_15-38-05_short. So với 20 ns, số cell 735 → 840; diện tích cell 5793.0600 → 7100.5600 µm². Clock ngắn gây vi phạm setup (slack âm), công cụ tối ưu để cân bằng tốc độ và diện tích.
 
 - Tan so toi da uoc luong (MHz): 148.88 (1000 / (20 - 13.2830)); ước lượng từ setup slack, không phải Fmax đo thực nghiệm.
 
