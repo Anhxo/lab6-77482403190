@@ -41,12 +41,14 @@ Thu chu ky ngan (CLOCK_PERIOD = .... ns):
 
 ## Buoc 5 - Layout
 
-- Kich thuoc die (um x um):
-- Mo ta ngan: cell dat o dau, duong nguon, cay clock:
+- Kich thuoc die (um x um): 113.9350 x 124.6550 µm; diện tích 14202.5674 µm² (DEF DIEAREA). GDS top: mul16; bounding box 113.9350 x 124.6550 µm.
+- Mo ta ngan: cell dat o dau, duong nguon, cay clock: DEF có 37 hàng standard cell đặt theo grid, 72 chân được khai báo, các net nguồn đặc biệt VGND, VPWR; netlist cuối chứa 57 cell clkbuf của thư viện SKY130. Kiểm tra top cell GDS bằng KLayout thành công.
 
 ## Buoc 6 - DRC va LVS
 
-- So loi DRC Magic:
-- So loi DRC KLayout:
-- Dong ket luan cua Netgen LVS:
-- So vi pham antenna:
+- So loi DRC Magic: 0
+- So loi DRC KLayout: 0; DRC của bộ định tuyến: 0.
+- Dong ket luan cua Netgen LVS: Final result: Circuits match uniquely. (LVS error count = 0).
+- So vi pham antenna: 0 net; 0 pin.
+
+- Ảnh layout (KLayout): [layout.png](layout.png).
